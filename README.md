@@ -4,7 +4,7 @@
 
 *The city never sleeps. Neither does the build pipeline.*
 
-[![LIVE DEMO](https://img.shields.io/badge/LIVE_DEMO-LIQUID_BARS-ffffff?style=for-the-badge&labelColor=000000&logo=render&logoColor=white)](https://lqdbars.onrender.com)
+[![SOURCE](https://img.shields.io/badge/SOURCE-HALO-ffffff?style=for-the-badge&labelColor=000000&logo=github&logoColor=white)](https://github.com/kaioken-glitch/Halo)
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-ffffff?style=for-the-badge&labelColor=000000&logo=linkedin&logoColor=white)](https://linkedin.com/in/dutchlady)
 [![EMAIL](https://img.shields.io/badge/EMAIL-HIRE_ME-ffffff?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=white)](mailto:lightningcyranus@gmail.com)
 
@@ -20,7 +20,7 @@ TRADE ....... Full-stack developer
 STUDYING .... Information Technology, final year (graduating Aug 2027)
 LAST SEEN ... Nairobi, Kenya
 STATUS ...... Available for internships and junior roles
-ON THE BOARD  Liquid Bars, a music player that doesn't feel like software
+ON THE BOARD  Halo, a desktop music player built for the whole listening experience
 LEARNING .... System design, Python, C#
 ```
 
@@ -28,32 +28,30 @@ I build web apps that work properly and look like someone cared. I'm drawn to in
 
 ---
 
-### EXHIBIT A: LIQUID BARS
+### EXHIBIT A: HALO
 
-> *A music player that doesn't feel like software.*
+> *A desktop music player built around discovery, playback, and a little atmosphere.*
 
-A full-featured player that runs entirely in the browser. No Electron, no native install.
+A native Rust music app with a full listening loop: search, discovery, playback, downloads, playlists, and account data.
 
-- Plays local files and streams YouTube audio through a Node/Express backend (`yt-dlp`)
-- Karaoke-style synced lyrics via LRCLIB
-- WebGL iridescence shader background that shifts with every track
-- UI colours derived from the album art
-- Supabase auth and user profiles
-- Fullscreen mobile player, shipped in Docker
+- Search and stream music from a Rust backend
+- Browse genre shelves and recently played tracks
+- Synced lyrics through LRCLIB
+- Download tracks for your local library
+- Save playlists and preserve per-user account data with Supabase
+- GPU-rendered UI and audio-reactive visual surfaces with Iced, WGSL, and WGPU
 
-**Stack:** React 18 · Vite · Node.js · Express · Supabase · OGL (WebGL) · Docker
+**Stack:** Rust · Iced · WGPU · WGSL · Axum · SQLx · Supabase · yt-dlp · Docker
 
-[**▶ Watch it run**](https://lqdbars.onrender.com) · [**Read the source**](https://github.com/kaioken-glitch/LQDBars)
-
-<!-- ADD A SCREEN RECORDING HERE (the shader reacting to a track). Put it in the repo and use:
-<p align="center"><img src="https://raw.githubusercontent.com/kaioken-glitch/kaioken-glitch/main/liquid-bars.gif" width="85%" alt="Liquid Bars demo" /></p>
--->
+[**Read the source**](https://github.com/kaioken-glitch/Halo)
 
 ---
 
 ### TOOLS OF THE TRADE
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![WGSL](https://img.shields.io/badge/-WGSL-000000?style=flat-square&logo=webgpu&logoColor=white)
 ![React](https://img.shields.io/badge/-React-000000?style=flat-square&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -84,19 +82,15 @@ A full-featured player that runs entirely in the browser. No Electron, no native
 ### THE RECORD
 
 ![Followers](https://img.shields.io/github/followers/kaioken-glitch?style=flat-square&labelColor=000000&color=ffffff&label=FOLLOWERS)
-![Stars](https://img.shields.io/github/stars/kaioken-glitch/LQDBars?style=flat-square&labelColor=000000&color=ffffff&label=LQDBARS_STARS)
-![Language](https://img.shields.io/github/languages/top/kaioken-glitch/LQDBars?style=flat-square&labelColor=000000&color=ffffff&label=TOP_LANGUAGE)
-![Last commit](https://img.shields.io/github/last-commit/kaioken-glitch/LQDBars?style=flat-square&labelColor=000000&color=ffffff&label=LAST_COMMIT)
+![Stars](https://img.shields.io/github/stars/kaioken-glitch/Halo?style=flat-square&labelColor=000000&color=ffffff&label=HALO_STARS)
+![Language](https://img.shields.io/github/languages/top/kaioken-glitch/Halo?style=flat-square&labelColor=000000&color=ffffff&label=TOP_LANGUAGE)
+![Last commit](https://img.shields.io/github/last-commit/kaioken-glitch/Halo?style=flat-square&labelColor=000000&color=ffffff&label=LAST_COMMIT)
 
 ---
 
-### EXHIBIT B
+### EXHIBIT B: LIQUID BARS
 
-<!-- Add 1-3 more projects here, even small ones. Format:
-**[Project name](link)**: one line on what it does and the outcome. `React` `Node`
--->
-
-*Classified. Coming soon.*
+**[Liquid Bars](https://github.com/kaioken-glitch/LQDBars)**: A browser-based music player with local playback, YouTube audio, synced lyrics, album-derived colours, and a reactive WebGL background. [Live demo](https://lqdbars.onrender.com) · `React` `Node.js` `Express` `Supabase` `OGL`
 
 ---
 
